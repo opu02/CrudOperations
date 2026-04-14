@@ -1,0 +1,294 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Music\\.NET\\CrudOperations\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\data\\booklibrarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\data\\booklibrarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\views\\authors\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\views\\authors\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\views\\authors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\views\\authors\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\views\\books\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\views\\books\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\views\\books\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\views\\books\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\views\\authors\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\views\\authors\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\views\\authors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\views\\authors\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\views\\authors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\views\\authors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|c:\\music\\.net\\crudoperations\\crudoperations\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EF600E84-8A09-C3E2-29F0-49289C777CED}|CrudOperations\\CrudOperations.csproj|solutionrelative:crudoperations\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "CrudOperations\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "CrudOperations\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAswDAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T11:48:25.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "CrudOperations\\Models\\Author.cs",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Models\\Author.cs",
+              "RelativeToolTip": "CrudOperations\\Models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:10:58.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthorsController.cs",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Controllers\\AuthorsController.cs",
+              "RelativeDocumentMoniker": "CrudOperations\\Controllers\\AuthorsController.cs",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Controllers\\AuthorsController.cs",
+              "RelativeToolTip": "CrudOperations\\Controllers\\AuthorsController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T11:48:09.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\appsettings.json",
+              "RelativeDocumentMoniker": "CrudOperations\\appsettings.json",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\appsettings.json",
+              "RelativeToolTip": "CrudOperations\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-15T08:47:52.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Program.cs",
+              "RelativeDocumentMoniker": "CrudOperations\\Program.cs",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Program.cs",
+              "RelativeToolTip": "CrudOperations\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T13:15:33.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookLibraryDBContext.cs",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Data\\BookLibraryDBContext.cs",
+              "RelativeDocumentMoniker": "CrudOperations\\Data\\BookLibraryDBContext.cs",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Data\\BookLibraryDBContext.cs",
+              "RelativeToolTip": "CrudOperations\\Data\\BookLibraryDBContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T11:46:39.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Authors\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CrudOperations\\Views\\Authors\\Delete.cshtml",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Authors\\Delete.cshtml",
+              "RelativeToolTip": "CrudOperations\\Views\\Authors\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T11:52:25.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "CrudOperations\\Models\\Book.cs",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Models\\Book.cs",
+              "RelativeToolTip": "CrudOperations\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:10:52.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Authors\\Create.cshtml",
+              "RelativeDocumentMoniker": "CrudOperations\\Views\\Authors\\Create.cshtml",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Authors\\Create.cshtml",
+              "RelativeToolTip": "CrudOperations\\Views\\Authors\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T11:51:46.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Authors\\Details.cshtml",
+              "RelativeDocumentMoniker": "CrudOperations\\Views\\Authors\\Details.cshtml",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Authors\\Details.cshtml",
+              "RelativeToolTip": "CrudOperations\\Views\\Authors\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T11:52:17.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Authors\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CrudOperations\\Views\\Authors\\Edit.cshtml",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Authors\\Edit.cshtml",
+              "RelativeToolTip": "CrudOperations\\Views\\Authors\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T11:51:59.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Authors\\Index.cshtml",
+              "RelativeDocumentMoniker": "CrudOperations\\Views\\Authors\\Index.cshtml",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Authors\\Index.cshtml",
+              "RelativeToolTip": "CrudOperations\\Views\\Authors\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T11:51:32.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Books\\Create.cshtml",
+              "RelativeDocumentMoniker": "CrudOperations\\Views\\Books\\Create.cshtml",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Books\\Create.cshtml",
+              "RelativeToolTip": "CrudOperations\\Views\\Books\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAUwCAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T13:13:42.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Books\\Details.cshtml",
+              "RelativeDocumentMoniker": "CrudOperations\\Views\\Books\\Details.cshtml",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Books\\Details.cshtml",
+              "RelativeToolTip": "CrudOperations\\Views\\Books\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T13:14:38.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Books\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CrudOperations\\Views\\Books\\Edit.cshtml",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Books\\Edit.cshtml",
+              "RelativeToolTip": "CrudOperations\\Views\\Books\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T13:14:04.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Books\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CrudOperations\\Views\\Books\\Delete.cshtml",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Books\\Delete.cshtml",
+              "RelativeToolTip": "CrudOperations\\Views\\Books\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T13:15:12.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Books\\Index.cshtml",
+              "RelativeDocumentMoniker": "CrudOperations\\Views\\Books\\Index.cshtml",
+              "ToolTip": "C:\\Music\\.NET\\CrudOperations\\CrudOperations\\Views\\Books\\Index.cshtml",
+              "RelativeToolTip": "CrudOperations\\Views\\Books\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T13:12:58.99Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

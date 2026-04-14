@@ -1,0 +1,21 @@
+﻿@model CrudOperations.Models.Author
+@{
+    ViewData["Title"] = "Delete Author";
+}
+
+<h2 class="text-danger">Delete Author</h2>
+<hr />
+<p class="text-danger">Are you sure? All associated books will also be deleted.</p>
+<dl class="row">
+    <dt class="col-sm-2">Name</dt>
+    <dd class="col-sm-10">@Model.Name</dd>
+    <dt class="col-sm-2">Age</dt>
+    <dd class="col-sm-10">@Model.Age</dd>
+    <dt class="col-sm-2">Books</dt>
+    <dd class="col-sm-10">@Model.Books.Count book(s) will be deleted</dd>
+</dl>
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Yes, Delete</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

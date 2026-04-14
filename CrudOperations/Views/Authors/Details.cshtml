@@ -1,0 +1,43 @@
+﻿@model CrudOperations.Models.Author
+@{
+    ViewData["Title"] = "Author Details";
+}
+
+<h2>Author Details</h2>
+<hr />
+<dl class="row">
+    <dt class="col-sm-2">ID</dt>
+    <dd class="col-sm-10">@Model.Id</dd>
+    <dt class="col-sm-2">Name</dt>
+    <dd class="col-sm-10">@Model.Name</dd>
+    <dt class="col-sm-2">Age</dt>
+    <dd class="col-sm-10">@Model.Age</dd>
+</dl>
+
+<h4 class="mt-4">Books by this Author</h4>
+@if (Model.Books.Any())
+{
+    <table class="table table-bordered table-sm">
+        <thead class="table-secondary">
+            <tr><th>Name</th><th>ISBN</th><th>Price</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var book in Model.Books)
+            {
+                <tr>
+                    <td>@book.Name</td>
+                    <td>@book.Isbn</td>
+                    <td>@book.Price.ToString("C")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+
+    <p class="text-muted">No books found for this author.</p>
+}
+
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+<a asp-action="Index" class="btn btn-secondary">Back to List</a>
